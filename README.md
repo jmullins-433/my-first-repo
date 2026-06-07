@@ -1,1 +1,7 @@
 My first repository.
+
+Product description
+
+list of features
+- feature 1
+- feature 2
